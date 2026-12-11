@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-07T06:45:26.805Z",
-  "count": 16,
+  "scraped_at": "2026-12-11T13:59:26.545Z",
+  "count": 20,
   "players": [
+    {
+      "id": "106788187832737",
+      "name": "Manuel Neuer",
+      "overall": 88,
+      "position": "GK",
+      "team": "Germany",
+      "style": "Offensive Goalkeeper",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187832737_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106653970182270",
+      "name": "Kylian Mbappe",
+      "overall": 88,
+      "position": "CF",
+      "team": "Paris Saint-Germain",
+      "style": "Goal Poacher",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106653970182270_l.png",
+      "type": "showtime"
+    },
     {
       "id": "106801609617192",
       "name": "Virgil van Dijk",
@@ -23,16 +43,6 @@
       "type": "showtime"
     },
     {
-      "id": "106788187832737",
-      "name": "Manuel Neuer",
-      "overall": 88,
-      "position": "GK",
-      "team": "Germany",
-      "style": "Offensive Goalkeeper",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187832737_l.png",
-      "type": "showtime"
-    },
-    {
       "id": "106778255821223",
       "name": "Erling Haaland",
       "overall": 88,
@@ -43,13 +53,33 @@
       "type": "showtime"
     },
     {
-      "id": "106653970182270",
-      "name": "Kylian Mbappe",
-      "overall": 88,
+      "id": "106787919475376",
+      "name": "Cristian Romero",
+      "overall": 87,
+      "position": "CB",
+      "team": "Argentina",
+      "style": "Destroyer",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787919475376_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106654775417922",
+      "name": "Robert Lewandowski",
+      "overall": 87,
       "position": "CF",
-      "team": "Paris Saint-Germain",
+      "team": "FC Barcelona",
       "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106653970182270_l.png",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106654775417922_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106788724799833",
+      "name": "Michael Olise",
+      "overall": 87,
+      "position": "AMF",
+      "team": "France",
+      "style": "Creative Playmaker",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788724799833_l.png",
       "type": "showtime"
     },
     {
@@ -93,63 +123,73 @@
       "type": "showtime"
     },
     {
-      "id": "106787919475376",
-      "name": "Cristian Romero",
+      "id": "106788456363289",
+      "name": "Enzo Fernandez",
       "overall": 87,
-      "position": "CB",
+      "position": "CMF",
       "team": "Argentina",
       "style": "Destroyer",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787919475376_l.png",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788456363289_l.png",
       "type": "showtime"
     },
     {
-      "id": "106654775417922",
-      "name": "Robert Lewandowski",
-      "overall": 87,
-      "position": "CF",
-      "team": "FC Barcelona",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106654775417922_l.png",
-      "type": "showtime"
-    },
-    {
-      "id": "106728863696709",
-      "name": "Jude Bellingham",
+      "id": "106788187843931",
+      "name": "Kevin De Bruyne",
       "overall": 87,
       "position": "AMF",
-      "team": "Madrid Chamartin B",
-      "style": "Hole Player",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106728863696709_l.png",
+      "team": "Belgium",
+      "style": "Creative Playmaker",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187843931_l.png",
       "type": "showtime"
     },
     {
-      "id": "106732621770975",
-      "name": "Rodrigo",
-      "overall": 87,
-      "position": "DMF",
-      "team": "Spain",
-      "style": "Orchestrator",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106732621770975_l.png",
-      "type": "showtime"
-    },
-    {
-      "id": "106768055197475",
-      "name": "Mohamed Salah",
-      "overall": 87,
-      "position": "RWF",
-      "team": "Liverpool R",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106768055197475_l.png",
-      "type": "showtime"
-    },
-    {
-      "id": "106773692395554",
-      "name": "Ousmane Dembele",
+      "id": "106787919411383",
+      "name": "Harry Kane",
       "overall": 87,
       "position": "CF",
-      "team": "Paris Saint-Germain",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106773692395554_l.png",
+      "team": "England",
+      "style": "Deep-Lying Forward",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787919411383_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106787651035597",
+      "name": "Unai Simon",
+      "overall": 87,
+      "position": "GK",
+      "team": "Spain",
+      "style": "Offensive Goalkeeper",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787651035597_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106786308879147",
+      "name": "Joao Pedro",
+      "overall": 87,
+      "position": "CF",
+      "team": "Chelsea B",
+      "style": "Deep-Lying Forward",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106786308879147_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106783356096959",
+      "name": "Suzuki Zion",
+      "overall": 87,
+      "position": "GK",
+      "team": "Japan",
+      "style": "Defensive Goalkeeper",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106783356096959_l.png",
+      "type": "showtime"
+    },
+    {
+      "id": "106782013894690",
+      "name": "Ousmane Dembele",
+      "overall": 87,
+      "position": "RWF",
+      "team": "France",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106782013894690_l.png",
       "type": "showtime"
     },
     {

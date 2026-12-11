@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T06:45:26.806Z",
+  "generated_at": "2026-12-11T13:59:26.547Z",
   "method": "position-relative",
   "note": "Tiers based on Z-score within each position group + card type bonus (Epic +1.5, BigTime +1.2, ShowTime +1.0). A player rated S is elite for their position, not just high overall.",
   "tiers": {
     "S": [
       {
-        "id": "106778255821223",
-        "name": "Erling Haaland",
+        "id": "106788187832737",
+        "name": "Manuel Neuer",
         "overall": 88,
-        "position": "CF",
-        "team": "Manchester B",
-        "style": "Target Man",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106778255821223_l.png",
+        "position": "GK",
+        "team": "Germany",
+        "style": "Offensive Goalkeeper",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187832737_l.png",
         "type": "showtime",
-        "finalScore": 2.2247448713915774
+        "finalScore": 2.414213562373105
       },
       {
         "id": "106653970182270",
@@ -24,7 +24,18 @@
         "style": "Goal Poacher",
         "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106653970182270_l.png",
         "type": "showtime",
-        "finalScore": 2.2247448713915774
+        "finalScore": 2.4142135623731047
+      },
+      {
+        "id": "106778255821223",
+        "name": "Erling Haaland",
+        "overall": 88,
+        "position": "CF",
+        "team": "Manchester B",
+        "style": "Target Man",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106778255821223_l.png",
+        "type": "showtime",
+        "finalScore": 2.4142135623731047
       },
       {
         "id": "106801609617192",
@@ -51,13 +62,13 @@
         "finalScore": 1
       },
       {
-        "id": "106788187832737",
-        "name": "Manuel Neuer",
-        "overall": 88,
-        "position": "GK",
-        "team": "Germany",
-        "style": "Offensive Goalkeeper",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187832737_l.png",
+        "id": "106788724799833",
+        "name": "Michael Olise",
+        "overall": 87,
+        "position": "AMF",
+        "team": "France",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788724799833_l.png",
         "type": "showtime",
         "finalScore": 1
       },
@@ -95,35 +106,35 @@
         "finalScore": 1
       },
       {
-        "id": "106728863696709",
-        "name": "Jude Bellingham",
+        "id": "106788456363289",
+        "name": "Enzo Fernandez",
+        "overall": 87,
+        "position": "CMF",
+        "team": "Argentina",
+        "style": "Destroyer",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788456363289_l.png",
+        "type": "showtime",
+        "finalScore": 1
+      },
+      {
+        "id": "106788187843931",
+        "name": "Kevin De Bruyne",
         "overall": 87,
         "position": "AMF",
-        "team": "Madrid Chamartin B",
-        "style": "Hole Player",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106728863696709_l.png",
+        "team": "Belgium",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106788187843931_l.png",
         "type": "showtime",
         "finalScore": 1
       },
       {
-        "id": "106732621770975",
-        "name": "Rodrigo",
-        "overall": 87,
-        "position": "DMF",
-        "team": "Spain",
-        "style": "Orchestrator",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106732621770975_l.png",
-        "type": "showtime",
-        "finalScore": 1
-      },
-      {
-        "id": "106768055197475",
-        "name": "Mohamed Salah",
+        "id": "106782013894690",
+        "name": "Ousmane Dembele",
         "overall": 87,
         "position": "RWF",
-        "team": "Liverpool R",
+        "team": "France",
         "style": "Prolific Winger",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106768055197475_l.png",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106782013894690_l.png",
         "type": "showtime",
         "finalScore": 1
       },
@@ -141,17 +152,6 @@
     ],
     "B": [
       {
-        "id": "106801072816519",
-        "name": "Alexander Isak",
-        "overall": 87,
-        "position": "CF",
-        "team": "Liverpool R",
-        "style": "Goal Poacher",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106801072816519_l.png",
-        "type": "showtime",
-        "finalScore": 0.1835034190722623
-      },
-      {
         "id": "106654775417922",
         "name": "Robert Lewandowski",
         "overall": 87,
@@ -160,18 +160,62 @@
         "style": "Goal Poacher",
         "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106654775417922_l.png",
         "type": "showtime",
-        "finalScore": 0.1835034190722623
+        "finalScore": 0.29289321881346264
       },
       {
-        "id": "106773692395554",
-        "name": "Ousmane Dembele",
+        "id": "106801072816519",
+        "name": "Alexander Isak",
         "overall": 87,
         "position": "CF",
-        "team": "Paris Saint-Germain",
+        "team": "Liverpool R",
         "style": "Goal Poacher",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106773692395554_l.png",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106801072816519_l.png",
         "type": "showtime",
-        "finalScore": 0.1835034190722623
+        "finalScore": 0.29289321881346264
+      },
+      {
+        "id": "106787919411383",
+        "name": "Harry Kane",
+        "overall": 87,
+        "position": "CF",
+        "team": "England",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787919411383_l.png",
+        "type": "showtime",
+        "finalScore": 0.29289321881346264
+      },
+      {
+        "id": "106786308879147",
+        "name": "Joao Pedro",
+        "overall": 87,
+        "position": "CF",
+        "team": "Chelsea B",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106786308879147_l.png",
+        "type": "showtime",
+        "finalScore": 0.29289321881346264
+      },
+      {
+        "id": "106787651035597",
+        "name": "Unai Simon",
+        "overall": 87,
+        "position": "GK",
+        "team": "Spain",
+        "style": "Offensive Goalkeeper",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106787651035597_l.png",
+        "type": "showtime",
+        "finalScore": 0.29289321881346253
+      },
+      {
+        "id": "106783356096959",
+        "name": "Suzuki Zion",
+        "overall": 87,
+        "position": "GK",
+        "team": "Japan",
+        "style": "Defensive Goalkeeper",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/106783356096959_l.png",
+        "type": "showtime",
+        "finalScore": 0.29289321881346253
       },
       {
         "id": "106787919475376",
