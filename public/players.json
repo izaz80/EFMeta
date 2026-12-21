@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T04:57:02.779Z",
+  "scraped_at": "2026-12-21T04:27:10.445Z",
   "count": 18,
   "players": [
     {
@@ -73,53 +73,13 @@
       "type": "epic"
     },
     {
-      "id": "88041460894376",
-      "name": "Gareth Bale",
-      "overall": 88,
-      "position": "RWF",
-      "team": "Madrid Chamartin B",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460894376_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88041460993461",
-      "name": "Luis Figo",
-      "overall": 88,
-      "position": "RWF",
-      "team": "Portugal",
-      "style": "Cross Specialist",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460993461_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88041460996837",
-      "name": "Fabio Cannavaro",
-      "overall": 88,
-      "position": "CB",
-      "team": "Piemonte BN",
-      "style": "Destroyer",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460996837_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88044145248321",
-      "name": "Luis Suarez",
-      "overall": 88,
+      "id": "88046292699674",
+      "name": "Zlatan Ibrahimovic",
+      "overall": 89,
       "position": "CF",
-      "team": "Uruguay",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145248321_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88044145253792",
-      "name": "Neymar Jr",
-      "overall": 88,
-      "position": "LWF",
-      "team": "Brazil",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145253792_l.png",
+      "team": "Internazionale Milano",
+      "style": "Fox In The Box",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292699674_l.png",
       "type": "epic"
     },
     {
@@ -163,6 +123,16 @@
       "type": "epic"
     },
     {
+      "id": "88046292831669",
+      "name": "Luis Figo",
+      "overall": 88,
+      "position": "RWF",
+      "team": "Madrid Chamartin B",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831669_l.png",
+      "type": "epic"
+    },
+    {
       "id": "88047366601026",
       "name": "Lamine Yamal",
       "overall": 88,
@@ -173,13 +143,43 @@
       "type": "epic"
     },
     {
-      "id": "88040387119642",
-      "name": "Zlatan Ibrahimovic",
+      "id": "88047634878520",
+      "name": "Wayne Rooney",
       "overall": 88,
-      "position": "CF",
-      "team": "Sweden",
-      "style": "Fox In The Box",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88040387119642_l.png",
+      "position": "SS",
+      "team": "Manchester United",
+      "style": "Hole Player",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634878520_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88045755964133",
+      "name": "Fabio Cannavaro",
+      "overall": 88,
+      "position": "CB",
+      "team": "Italy",
+      "style": null,
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964133_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88046292706217",
+      "name": "Franck Ribery",
+      "overall": 88,
+      "position": "LWF",
+      "team": "Munchen RW",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292706217_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88041460894376",
+      "name": "Gareth Bale",
+      "overall": 88,
+      "position": "RWF",
+      "team": "Madrid Chamartin B",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460894376_l.png",
       "type": "epic"
     }
   ]
