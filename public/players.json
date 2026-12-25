@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T05:12:53.369Z",
+  "scraped_at": "2026-12-25T04:57:23.918Z",
   "count": 34,
   "players": [
     {
@@ -23,53 +23,13 @@
       "type": "epic"
     },
     {
-      "id": "88041460993514",
-      "name": "Ruud Gullit",
+      "id": "88046292699674",
+      "name": "Zlatan Ibrahimovic",
       "overall": 89,
       "position": "CF",
-      "team": "Netherlands",
+      "team": "Internazionale Milano",
       "style": "Fox In The Box",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460993514_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88044145348075",
-      "name": "Johan Cruyff",
-      "overall": 89,
-      "position": "AMF",
-      "team": "Netherlands",
-      "style": "Hole Player",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145348075_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88044145351392",
-      "name": "Lilian Thuram",
-      "overall": 89,
-      "position": "RB",
-      "team": "France",
-      "style": "Defensive Full-back",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145351392_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88045755828950",
-      "name": "George Best",
-      "overall": 89,
-      "position": "RWF",
-      "team": "Northern Ireland",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755828950_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88045755863174",
-      "name": "Eden Hazard",
-      "overall": 89,
-      "position": "LWF",
-      "team": "Chelsea B",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755863174_l.png",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292699674_l.png",
       "type": "epic"
     },
     {
@@ -83,73 +43,63 @@
       "type": "epic"
     },
     {
-      "id": "88046292699674",
-      "name": "Zlatan Ibrahimovic",
+      "id": "88045755863174",
+      "name": "Eden Hazard",
+      "overall": 89,
+      "position": "LWF",
+      "team": "Chelsea B",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755863174_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88045755828950",
+      "name": "George Best",
+      "overall": 89,
+      "position": "RWF",
+      "team": "Northern Ireland",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755828950_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88044145351392",
+      "name": "Lilian Thuram",
+      "overall": 89,
+      "position": "RB",
+      "team": "France",
+      "style": "Defensive Full-back",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145351392_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88044145348075",
+      "name": "Johan Cruyff",
+      "overall": 89,
+      "position": "AMF",
+      "team": "Netherlands",
+      "style": "Hole Player",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145348075_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88041460993514",
+      "name": "Ruud Gullit",
       "overall": 89,
       "position": "CF",
-      "team": "Internazionale Milano",
+      "team": "Netherlands",
       "style": "Fox In The Box",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292699674_l.png",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460993514_l.png",
       "type": "epic"
     },
     {
-      "id": "88045755829934",
-      "name": "Kaka",
+      "id": "88047634986161",
+      "name": "Gianluca Zambrotta",
       "overall": 88,
-      "position": "AMF",
-      "team": "Madrid Chamartin B",
-      "style": "Classic No. 10",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755829934_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88045755869252",
-      "name": "Raphael Varane",
-      "overall": 88,
-      "position": "CB",
-      "team": "Madrid Chamartin B",
-      "style": "Build Up",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755869252_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88045755964138",
-      "name": "Andriy Shevchenko",
-      "overall": 88,
-      "position": "CF",
-      "team": "AC Milan",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964138_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88046024308919",
-      "name": "Harry Kane",
-      "overall": 88,
-      "position": "SS",
-      "team": "England",
-      "style": "Creative Playmaker",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046024308919_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88046292831669",
-      "name": "Luis Figo",
-      "overall": 88,
-      "position": "RWF",
-      "team": "Madrid Chamartin B",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831669_l.png",
-      "type": "epic"
-    },
-    {
-      "id": "88047366601026",
-      "name": "Lamine Yamal",
-      "overall": 88,
-      "position": "RWF",
-      "team": "FC Barcelona",
-      "style": "Roaming Flank",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047366601026_l.png",
+      "position": "RB",
+      "team": "Piemonte BN",
+      "style": "Offensive Wingback",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634986161_l.png",
       "type": "epic"
     },
     {
@@ -163,6 +113,46 @@
       "type": "epic"
     },
     {
+      "id": "88047366601026",
+      "name": "Lamine Yamal",
+      "overall": 88,
+      "position": "RWF",
+      "team": "FC Barcelona",
+      "style": "Roaming Flank",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047366601026_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88046292831669",
+      "name": "Luis Figo",
+      "overall": 88,
+      "position": "RWF",
+      "team": "Madrid Chamartin B",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831669_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88046024308919",
+      "name": "Harry Kane",
+      "overall": 88,
+      "position": "SS",
+      "team": "England",
+      "style": "Creative Playmaker",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046024308919_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88045755964138",
+      "name": "Andriy Shevchenko",
+      "overall": 88,
+      "position": "CF",
+      "team": "AC Milan",
+      "style": "Goal Poacher",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964138_l.png",
+      "type": "epic"
+    },
+    {
       "id": "88045755964133",
       "name": "Fabio Cannavaro",
       "overall": 88,
@@ -173,34 +163,54 @@
       "type": "epic"
     },
     {
-      "id": "88046292706217",
-      "name": "Franck Ribery",
+      "id": "88045755869252",
+      "name": "Raphael Varane",
       "overall": 88,
-      "position": "LWF",
-      "team": "Munchen RW",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292706217_l.png",
+      "position": "CB",
+      "team": "Madrid Chamartin B",
+      "style": "Build Up",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755869252_l.png",
       "type": "epic"
     },
     {
-      "id": "88041460894376",
+      "id": "88045755829934",
+      "name": "Kaka",
+      "overall": 88,
+      "position": "AMF",
+      "team": "Madrid Chamartin B",
+      "style": "Classic No. 10",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755829934_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88044145253792",
+      "name": "Neymar Jr",
+      "overall": 88,
+      "position": "LWF",
+      "team": "Brazil",
+      "style": "Prolific Winger",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145253792_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88044145248321",
+      "name": "Luis Suarez",
+      "overall": 88,
+      "position": "CF",
+      "team": "Uruguay",
+      "style": "Goal Poacher",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145248321_l.png",
+      "type": "epic"
+    },
+    {
+      "id": "88041729329832",
       "name": "Gareth Bale",
       "overall": 88,
       "position": "RWF",
       "team": "Madrid Chamartin B",
       "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460894376_l.png",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041729329832_l.png",
       "type": "epic"
-    },
-    {
-      "id": "89138288136169",
-      "name": "Andres Iniesta",
-      "overall": 88,
-      "position": "LMF",
-      "team": "Spain",
-      "style": "Hole Player",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288136169_l.png",
-      "type": "bigtime"
     },
     {
       "id": "89139361874801",
@@ -213,13 +223,13 @@
       "type": "bigtime"
     },
     {
-      "id": "89138556678270",
-      "name": "Kylian Mbappe",
-      "overall": 87,
-      "position": "CF",
-      "team": "France",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556678270_l.png",
+      "id": "89138288136169",
+      "name": "Andres Iniesta",
+      "overall": 88,
+      "position": "LMF",
+      "team": "Spain",
+      "style": "Hole Player",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288136169_l.png",
       "type": "bigtime"
     },
     {
@@ -260,6 +270,16 @@
       "team": "Spain",
       "style": "Orchestrator",
       "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556678367_l.png",
+      "type": "bigtime"
+    },
+    {
+      "id": "89138556678270",
+      "name": "Kylian Mbappe",
+      "overall": 87,
+      "position": "CF",
+      "team": "France",
+      "style": "Goal Poacher",
+      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556678270_l.png",
       "type": "bigtime"
     },
     {
@@ -320,26 +340,6 @@
       "team": "Manchester United",
       "style": "Creative Playmaker",
       "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138019757152_l.png",
-      "type": "bigtime"
-    },
-    {
-      "id": "89134261635137",
-      "name": "Luis Suarez",
-      "overall": 87,
-      "position": "CF",
-      "team": "FC Barcelona",
-      "style": "Goal Poacher",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89134261635137_l.png",
-      "type": "bigtime"
-    },
-    {
-      "id": "89133993205152",
-      "name": "Neymar Jr",
-      "overall": 87,
-      "position": "LWF",
-      "team": "FC Barcelona",
-      "style": "Prolific Winger",
-      "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89133993205152_l.png",
       "type": "bigtime"
     }
   ]
