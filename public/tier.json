@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-30T05:21:18.867Z",
+  "generated_at": "2026-12-31T05:23:35.002Z",
   "method": "position-relative",
   "note": "Tiers based on Z-score within each position group + card type bonus (Epic +1.5, BigTime +1.2, ShowTime +1.0). A player rated S is elite for their position, not just high overall.",
   "tiers": {
     "S": [
+      {
+        "id": "88044145348075",
+        "name": "Johan Cruyff",
+        "overall": 89,
+        "position": "AMF",
+        "team": "Netherlands",
+        "style": "Hole Player",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145348075_l.png",
+        "type": "epic",
+        "finalScore": 3.6572774865200213
+      },
+      {
+        "id": "88046292699674",
+        "name": "Zlatan Ibrahimovic",
+        "overall": 89,
+        "position": "CF",
+        "team": "Internazionale Milano",
+        "style": "Fox In The Box",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292699674_l.png",
+        "type": "epic",
+        "finalScore": 3.6354963890360934
+      },
+      {
+        "id": "88041460993514",
+        "name": "Ruud Gullit",
+        "overall": 89,
+        "position": "CF",
+        "team": "Netherlands",
+        "style": "Fox In The Box",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460993514_l.png",
+        "type": "epic",
+        "finalScore": 3.6354963890360934
+      },
+      {
+        "id": "88045755960770",
+        "name": "Paolo Maldini",
+        "overall": 89,
+        "position": "CB",
+        "team": "Italy",
+        "style": "Build Up",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755960770_l.png",
+        "type": "epic",
+        "finalScore": 3.2392527130926063
+      },
       {
         "id": "88045755828950",
         "name": "George Best",
@@ -16,48 +60,26 @@
         "finalScore": 3.2320508075688776
       },
       {
-        "id": "88040387119495",
-        "name": "Pele",
-        "overall": 89,
+        "id": "88047634875351",
+        "name": "Gianluigi Buffon",
+        "overall": 88,
+        "position": "GK",
+        "team": "Piemonte BN",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634875351_l.png",
+        "type": "epic",
+        "finalScore": 3.2320508075688776
+      },
+      {
+        "id": "89138556575063",
+        "name": "Lionel Messi",
+        "overall": 90,
         "position": "SS",
-        "team": "Santos FC",
-        "style": "Creative Playmaker",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88040387119495_l.png",
-        "type": "epic",
-        "finalScore": 2.914213562373105
-      },
-      {
-        "id": "88045755960770",
-        "name": "Paolo Maldini",
-        "overall": 89,
-        "position": "CB",
-        "team": "Italy",
-        "style": "Build Up",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755960770_l.png",
-        "type": "epic",
-        "finalScore": 2.914213562373105
-      },
-      {
-        "id": "88046292699674",
-        "name": "Zlatan Ibrahimovic",
-        "overall": 89,
-        "position": "CF",
-        "team": "Internazionale Milano",
-        "style": "Fox In The Box",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292699674_l.png",
-        "type": "epic",
-        "finalScore": 2.5
-      },
-      {
-        "id": "88045755863174",
-        "name": "Eden Hazard",
-        "overall": 89,
-        "position": "LWF",
-        "team": "Chelsea B",
-        "style": "Prolific Winger",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755863174_l.png",
-        "type": "epic",
-        "finalScore": 2.5
+        "team": "Argentina",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556575063_l.png",
+        "type": "bigtime",
+        "finalScore": 2.726645067227588
       },
       {
         "id": "88044145351392",
@@ -68,32 +90,253 @@
         "style": "Defensive Full-back",
         "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145351392_l.png",
         "type": "epic",
-        "finalScore": 2.5
+        "finalScore": 2.724744871391589
       },
       {
-        "id": "88044145348075",
-        "name": "Johan Cruyff",
+        "id": "88045755863174",
+        "name": "Eden Hazard",
         "overall": 89,
-        "position": "AMF",
-        "team": "Netherlands",
+        "position": "LWF",
+        "team": "Chelsea B",
+        "style": "Prolific Winger",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755863174_l.png",
+        "type": "epic",
+        "finalScore": 2.6470786693528088
+      },
+      {
+        "id": "89138288136169",
+        "name": "Andres Iniesta",
+        "overall": 88,
+        "position": "LMF",
+        "team": "Spain",
         "style": "Hole Player",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145348075_l.png",
-        "type": "epic",
-        "finalScore": 2.5
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288136169_l.png",
+        "type": "bigtime",
+        "finalScore": 2.6142135623730898
       },
       {
-        "id": "88041460993514",
-        "name": "Ruud Gullit",
+        "id": "88040387119495",
+        "name": "Pele",
         "overall": 89,
-        "position": "CF",
-        "team": "Netherlands",
-        "style": "Fox In The Box",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88041460993514_l.png",
+        "position": "SS",
+        "team": "Santos FC",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88040387119495_l.png",
         "type": "epic",
-        "finalScore": 2.5
+        "finalScore": 2.398026510133876
+      },
+      {
+        "id": "88045755829934",
+        "name": "Kaka",
+        "overall": 88,
+        "position": "AMF",
+        "team": "Madrid Chamartin B",
+        "style": "Classic No. 10",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755829934_l.png",
+        "type": "epic",
+        "finalScore": 2.284464540552733
+      },
+      {
+        "id": "88045755964138",
+        "name": "Andriy Shevchenko",
+        "overall": 88,
+        "position": "CF",
+        "team": "AC Milan",
+        "style": "Goal Poacher",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964138_l.png",
+        "type": "epic",
+        "finalScore": 2.242781352708205
+      },
+      {
+        "id": "88044145248321",
+        "name": "Luis Suarez",
+        "overall": 88,
+        "position": "CF",
+        "team": "Uruguay",
+        "style": "Goal Poacher",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145248321_l.png",
+        "type": "epic",
+        "finalScore": 2.242781352708205
+      },
+      {
+        "id": "88046292831665",
+        "name": "David Beckham",
+        "overall": 87,
+        "position": "CMF",
+        "team": "Madrid Chamartin B",
+        "style": "Orchestrator",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831665_l.png",
+        "type": "epic",
+        "finalScore": 2.2071067811865372
       }
     ],
-    "A": [],
+    "A": [
+      {
+        "id": "89139361874801",
+        "name": "Thierry Henry",
+        "overall": 88,
+        "position": "CF",
+        "team": "Arsenal FC",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89139361874801_l.png",
+        "type": "bigtime",
+        "finalScore": 1.9427813527082045
+      },
+      {
+        "id": "88047634878520",
+        "name": "Wayne Rooney",
+        "overall": 88,
+        "position": "SS",
+        "team": "Manchester United",
+        "style": "Hole Player",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634878520_l.png",
+        "type": "epic",
+        "finalScore": 1.7694079530401636
+      },
+      {
+        "id": "88046024308919",
+        "name": "Harry Kane",
+        "overall": 88,
+        "position": "SS",
+        "team": "England",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046024308919_l.png",
+        "type": "epic",
+        "finalScore": 1.7694079530401636
+      },
+      {
+        "id": "88044145253792",
+        "name": "Neymar Jr",
+        "overall": 88,
+        "position": "LWF",
+        "team": "Brazil",
+        "style": "Prolific Winger",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145253792_l.png",
+        "type": "epic",
+        "finalScore": 1.7294157338705618
+      },
+      {
+        "id": "88046292706217",
+        "name": "Franck Ribery",
+        "overall": 88,
+        "position": "LWF",
+        "team": "Munchen RW",
+        "style": "Prolific Winger",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292706217_l.png",
+        "type": "epic",
+        "finalScore": 1.7294157338705618
+      },
+      {
+        "id": "88047634986161",
+        "name": "Gianluca Zambrotta",
+        "overall": 88,
+        "position": "RB",
+        "team": "Piemonte BN",
+        "style": "Offensive Wingback",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634986161_l.png",
+        "type": "epic",
+        "finalScore": 1.5
+      },
+      {
+        "id": "88046292831692",
+        "name": "Roberto Carlos",
+        "overall": 87,
+        "position": "LB",
+        "team": "Madrid Chamartin B",
+        "style": "Offensive Wingback",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831692_l.png",
+        "type": "epic",
+        "finalScore": 1.5
+      },
+      {
+        "id": "88046292831677",
+        "name": "Patrick Vieira",
+        "overall": 87,
+        "position": "DMF",
+        "team": "Arsenal FC",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831677_l.png",
+        "type": "epic",
+        "finalScore": 1.5
+      },
+      {
+        "id": "88045755964130",
+        "name": "Claude Makelele",
+        "overall": 87,
+        "position": "DMF",
+        "team": "Chelsea B",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964130_l.png",
+        "type": "epic",
+        "finalScore": 1.5
+      },
+      {
+        "id": "89138556678367",
+        "name": "Rodrigo",
+        "overall": 87,
+        "position": "DMF",
+        "team": "Spain",
+        "style": "Orchestrator",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556678367_l.png",
+        "type": "bigtime",
+        "finalScore": 1.2
+      },
+      {
+        "id": "89135067044780",
+        "name": "Cole Palmer",
+        "overall": 86,
+        "position": "RMF",
+        "team": "Chelsea B",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89135067044780_l.png",
+        "type": "bigtime",
+        "finalScore": 1.2
+      },
+      {
+        "id": "89135066963747",
+        "name": "Mohamed Salah",
+        "overall": 86,
+        "position": "RMF",
+        "team": "Liverpool R",
+        "style": "Hole Player",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89135066963747_l.png",
+        "type": "bigtime",
+        "finalScore": 1.2
+      },
+      {
+        "id": "88046292831706",
+        "name": "Dennis Bergkamp",
+        "overall": 87,
+        "position": "SS",
+        "team": "Arsenal FC",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831706_l.png",
+        "type": "epic",
+        "finalScore": 1.1407893959464515
+      },
+      {
+        "id": "88046292831716",
+        "name": "Sol Campbell",
+        "overall": 87,
+        "position": "CB",
+        "team": "Arsenal FC",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831716_l.png",
+        "type": "epic",
+        "finalScore": 1.0256583509747408
+      },
+      {
+        "id": "88045755964131",
+        "name": "Jaap Stam",
+        "overall": 87,
+        "position": "CB",
+        "team": "Manchester United",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964131_l.png",
+        "type": "epic",
+        "finalScore": 1.0256583509747408
+      }
+    ],
     "B": [
       {
         "id": "88047366601026",
@@ -129,106 +372,195 @@
         "finalScore": 0.9226497308103742
       },
       {
-        "id": "88047634878520",
-        "name": "Wayne Rooney",
-        "overall": 88,
-        "position": "SS",
+        "id": "87963346142036",
+        "name": "Iker Casillas",
+        "overall": 87,
+        "position": "GK",
+        "team": "Spain",
+        "style": "Offensive Goalkeeper",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/87963346142036_l.png",
+        "type": "epic",
+        "finalScore": 0.9226497308103742
+      },
+      {
+        "id": "88046292835047",
+        "name": "Peter Schmeichel",
+        "overall": 87,
+        "position": "GK",
         "team": "Manchester United",
-        "style": "Hole Player",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634878520_l.png",
-        "type": "epic",
-        "finalScore": 0.7928932188134625
-      },
-      {
-        "id": "88046024308919",
-        "name": "Harry Kane",
-        "overall": 88,
-        "position": "SS",
-        "team": "England",
-        "style": "Creative Playmaker",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046024308919_l.png",
-        "type": "epic",
-        "finalScore": 0.7928932188134625
-      },
-      {
-        "id": "88045755964133",
-        "name": "Fabio Cannavaro",
-        "overall": 88,
-        "position": "CB",
-        "team": "Italy",
         "style": null,
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964133_l.png",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292835047_l.png",
         "type": "epic",
-        "finalScore": 0.7928932188134625
+        "finalScore": 0.9226497308103742
       },
       {
-        "id": "88045755869252",
-        "name": "Raphael Varane",
-        "overall": 88,
-        "position": "CB",
-        "team": "Madrid Chamartin B",
-        "style": "Build Up",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755869252_l.png",
+        "id": "88046292697896",
+        "name": "David Seaman",
+        "overall": 87,
+        "position": "GK",
+        "team": "Arsenal FC",
+        "style": null,
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292697896_l.png",
         "type": "epic",
-        "finalScore": 0.7928932188134625
+        "finalScore": 0.9226497308103742
       },
       {
-        "id": "88047634986161",
-        "name": "Gianluca Zambrotta",
-        "overall": 88,
-        "position": "RB",
-        "team": "Piemonte BN",
-        "style": "Offensive Wingback",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634986161_l.png",
-        "type": "epic",
-        "finalScore": 0.5
-      },
-      {
-        "id": "88045755964138",
-        "name": "Andriy Shevchenko",
-        "overall": 88,
-        "position": "CF",
-        "team": "AC Milan",
-        "style": "Goal Poacher",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755964138_l.png",
-        "type": "epic",
-        "finalScore": 0.5
-      },
-      {
-        "id": "88045755829934",
-        "name": "Kaka",
-        "overall": 88,
+        "id": "88046292831719",
+        "name": "Roberto Baggio",
+        "overall": 87,
         "position": "AMF",
-        "team": "Madrid Chamartin B",
-        "style": "Classic No. 10",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755829934_l.png",
+        "team": "Internazionale Milano",
+        "style": "Hole Player",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292831719_l.png",
         "type": "epic",
-        "finalScore": 0.5
+        "finalScore": 0.9116515945854452
       },
       {
-        "id": "88044145253792",
-        "name": "Neymar Jr",
-        "overall": 88,
-        "position": "LWF",
-        "team": "Brazil",
-        "style": "Prolific Winger",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145253792_l.png",
-        "type": "epic",
-        "finalScore": 0.5
-      },
-      {
-        "id": "88044145248321",
-        "name": "Luis Suarez",
-        "overall": 88,
+        "id": "88047635009046",
+        "name": "Michael Owen",
+        "overall": 87,
         "position": "CF",
-        "team": "Uruguay",
+        "team": "Liverpool R",
         "style": "Goal Poacher",
-        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88044145248321_l.png",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047635009046_l.png",
         "type": "epic",
-        "finalScore": 0.5
+        "finalScore": 0.8500663163803159
+      },
+      {
+        "id": "88047634878080",
+        "name": "Carlos Tevez",
+        "overall": 87,
+        "position": "CF",
+        "team": "Manchester United",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047634878080_l.png",
+        "type": "epic",
+        "finalScore": 0.8500663163803159
+      },
+      {
+        "id": "88047366549630",
+        "name": "Kylian Mbappe",
+        "overall": 87,
+        "position": "CF",
+        "team": "France",
+        "style": "Goal Poacher",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88047366549630_l.png",
+        "type": "epic",
+        "finalScore": 0.8500663163803159
+      },
+      {
+        "id": "88046292730790",
+        "name": "Sergio Aguero",
+        "overall": 87,
+        "position": "CF",
+        "team": "Manchester B",
+        "style": "Goal Poacher",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88046292730790_l.png",
+        "type": "epic",
+        "finalScore": 0.8500663163803159
+      },
+      {
+        "id": "88045755960809",
+        "name": "Marco van Basten",
+        "overall": 87,
+        "position": "CF",
+        "team": "Netherlands",
+        "style": "Fox In The Box",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/88045755960809_l.png",
+        "type": "epic",
+        "finalScore": 0.8500663163803159
+      },
+      {
+        "id": "89138288270047",
+        "name": "Marcel Desailly",
+        "overall": 87,
+        "position": "CB",
+        "team": "France",
+        "style": "Destroyer",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288270047_l.png",
+        "type": "bigtime",
+        "finalScore": 0.7256583509747409
+      },
+      {
+        "id": "89138556700485",
+        "name": "Jude Bellingham",
+        "overall": 87,
+        "position": "AMF",
+        "team": "England",
+        "style": "Hole Player",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138556700485_l.png",
+        "type": "bigtime",
+        "finalScore": 0.6116515945854452
+      },
+      {
+        "id": "89138288266704",
+        "name": "Ronaldinho Gaucho",
+        "overall": 87,
+        "position": "AMF",
+        "team": "Brazil",
+        "style": "Creative Playmaker",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288266704_l.png",
+        "type": "bigtime",
+        "finalScore": 0.6116515945854452
       }
     ],
-    "C": [],
+    "C": [
+      {
+        "id": "89138288138433",
+        "name": "Philipp Lahm",
+        "overall": 87,
+        "position": "RB",
+        "team": "Germany",
+        "style": "Offensive Wingback",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138288138433_l.png",
+        "type": "bigtime",
+        "finalScore": -0.024744871391588985
+      },
+      {
+        "id": "89138019805599",
+        "name": "Declan Rice",
+        "overall": 86,
+        "position": "CMF",
+        "team": "Arsenal FC",
+        "style": "Box To Box",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138019805599_l.png",
+        "type": "bigtime",
+        "finalScore": -0.21421356237310518
+      },
+      {
+        "id": "89138019807847",
+        "name": "Gabriel Magalhaes",
+        "overall": 86,
+        "position": "CB",
+        "team": "Arsenal FC",
+        "style": "Destroyer",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138019807847_l.png",
+        "type": "bigtime",
+        "finalScore": -0.3811388300841918
+      },
+      {
+        "id": "89138019825360",
+        "name": "K. Kvaratskhelia",
+        "overall": 86,
+        "position": "LWF",
+        "team": "Paris Saint-Germain",
+        "style": "Prolific Winger",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89138019825360_l.png",
+        "type": "bigtime",
+        "finalScore": -0.4059101370939322
+      },
+      {
+        "id": "89061247290863",
+        "name": "Diego Maradona",
+        "overall": 85,
+        "position": "SS",
+        "team": "Argentina",
+        "style": "Deep-Lying Forward",
+        "imageUrl": "https://efimg.com/efootballhub22/images/player_cards/89061247290863_l.png",
+        "type": "bigtime",
+        "finalScore": -0.41644771824097293
+      }
+    ],
     "D": []
   }
 }
